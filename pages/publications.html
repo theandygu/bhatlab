@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Publications — Bhat Liver Lab</title>
+  <meta name="description" content="Peer-reviewed publications from the Bhat Liver Lab covering AI in transplantation, precision medicine, liver disease, and multimodal machine learning.">
+  <link rel="stylesheet" href="../css/main.css">
+  <link rel="stylesheet" href="../css/publications.css">
+</head>
+<body>
+
+<nav class="nav" id="nav">
+  <a href="../index.html" class="nav__logo">
+    <div class="nav__logo-mark">BL</div>
+    <div class="nav__logo-text">Bhat Liver Lab<span class="nav__logo-sub">UHN · University of Toronto</span></div>
+  </a>
+  <ul class="nav__links">
+    <li><a href="../index.html" class="nav__link">Home</a></li>
+    <li><a href="research.html" class="nav__link">Research</a></li>
+    <li><a href="team.html" class="nav__link">Team</a></li>
+    <li><a href="publications.html" class="nav__link active">Publications</a></li>
+    <li><a href="news.html" class="nav__link">News</a></li>
+    <li><a href="contact.html" class="nav__link">Contact</a></li>
+  </ul>
+  <a href="contact.html" class="nav__cta">Join the Lab</a>
+  <button class="nav__burger" aria-label="Menu"><span></span><span></span><span></span></button>
+</nav>
+<div class="nav__mobile">
+  <button class="nav__mobile-close" aria-label="Close">✕</button>
+  <a href="../index.html" class="nav__link">Home</a>
+  <a href="research.html" class="nav__link">Research</a>
+  <a href="team.html" class="nav__link">Team</a>
+  <a href="publications.html" class="nav__link">Publications</a>
+  <a href="news.html" class="nav__link">News</a>
+  <a href="contact.html" class="nav__link">Contact</a>
+</div>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="page-hero__bg"><div class="page-hero__orb"></div></div>
+  <div class="container page-hero__inner">
+    <div class="reveal">
+      <p class="section-eyebrow">Peer-Reviewed Research</p>
+      <h1 class="page-hero__title">Publications</h1>
+      <p class="page-hero__lead">Selected peer-reviewed publications from the Bhat Lab spanning AI in transplantation, multimodal machine learning, precision medicine, and systems biology of liver disease.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FILTER BAR -->
+<div class="pub-filter container reveal">
+  <button class="pub-filter__btn active" data-filter="all">All</button>
+  <button class="pub-filter__btn" data-filter="ai-ml">AI &amp; Machine Learning</button>
+  <button class="pub-filter__btn" data-filter="transplant">Transplant Outcomes</button>
+  <button class="pub-filter__btn" data-filter="hcc">HCC &amp; Cancer</button>
+  <button class="pub-filter__btn" data-filter="metabolic">Metabolic Disease</button>
+  <button class="pub-filter__btn" data-filter="biology">Molecular Biology</button>
+</div>
+
+<!-- PUBLICATIONS LIST -->
+<section class="pubs-section section-pad">
+  <div class="container">
+
+    <!-- HIGHLIGHT PUBS -->
+    <div class="pub-highlight reveal" data-category="ai-ml transplant">
+      <div class="pub-highlight__badge">
+        <span class="tag">Lancet Digital Health · 2021</span>
+        <span class="pub-highlight__impact">Landmark Paper</span>
+      </div>
+      <h2 class="pub-highlight__title">Long-term mortality risk stratification of liver transplant recipients: real-time application of deep learning algorithms on longitudinal data</h2>
+      <p class="pub-highlight__authors">Osvald Nitski, Amirhossein Azhie, Fakhar Ali Qazi-Arisar, Xueqi Wang, Shihao Ma, Leslie Lilly, Kymberly D Watt, Josh Levitsky, Sumeet K Asrani, Douglas S Lee, Barry B Rubin, <strong>Mamatha Bhat*</strong>, Bo Wang*</p>
+      <p class="pub-highlight__citation">Lancet Digit Health. 2021 Apr 9;S2589-7500(21)00040-6. PMID: 33858815</p>
+      <p class="pub-highlight__abstract">Deep learning models including a Transformer architecture trained on 42,146 SRTR liver transplant recipients achieved AUROC of 0.804 for 1-year and 0.733 for 5-year mortality prediction—significantly outperforming logistic regression across cardiovascular, infection, graft failure, and cancer endpoints. Validated externally at UHN (n=3,269). The study demonstrates that deep learning can incorporate longitudinal follow-up data to continuously update risk predictions at routine clinical visits.</p>
+      <div class="pub-highlight__metrics">
+        <div class="pub-metric">
+          <span class="pub-metric__val">0.859</span>
+          <span class="pub-metric__label">AUROC — Graft Failure (1yr)</span>
+        </div>
+        <div class="pub-metric">
+          <span class="pub-metric__val">0.804</span>
+          <span class="pub-metric__label">AUROC — Overall (1yr, SRTR)</span>
+        </div>
+        <div class="pub-metric">
+          <span class="pub-metric__val">42,146</span>
+          <span class="pub-metric__label">Training cohort (SRTR)</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="pub-highlight reveal" data-category="biology hcc">
+      <div class="pub-highlight__badge">
+        <span class="tag">FASEB Journal · 2021</span>
+      </div>
+      <h2 class="pub-highlight__title">The Hippo pathway: A master regulator of liver metabolism, regeneration, and disease</h2>
+      <p class="pub-highlight__authors">Anh Thu Nguyen-Lefebvre, Nazia Selzner, Jeffrey L Wrana, <strong>Mamatha Bhat</strong></p>
+      <p class="pub-highlight__citation">FASEB J. 2021 May;35(5):e21570. PMID: 33831275</p>
+      <p class="pub-highlight__abstract">Comprehensive review of the Hippo signalling pathway as a regulator of liver size, regeneration, stem cell self-renewal, and hepatic malignancy. Covers upstream activation mechanisms following partial hepatectomy, downstream YAP/TAZ effector roles, and discusses how targeting the Hippo cascade may improve liver regeneration outcomes and suppress liver tumorigenesis.</p>
+    </div>
+
+    <div class="pub-highlight reveal" data-category="transplant metabolic">
+      <div class="pub-highlight__badge">
+        <span class="tag">Clinical Gastroenterology and Hepatology · 2021</span>
+      </div>
+      <h2 class="pub-highlight__title">Predicting Long-Term Survival After Liver Transplantation in Patients With NASH Cirrhosis</h2>
+      <p class="pub-highlight__authors">Ravikiran S Karnam, Nicholas Mitsakakis, Giovanna Saracino, Leslie Lilly, Sumeet K Asrani, <strong>Mamatha Bhat</strong></p>
+      <p class="pub-highlight__citation">Clin Gastroenterol Hepatol. 2021 Jan 16;S1542-3565(21)00071-9. PMID: 33465480</p>
+      <p class="pub-highlight__abstract">Identified predictors of 5-year post-transplant survival in NASH cirrhosis patients, delineating those who derive clear benefit from liver transplant versus those in whom transplant may be futile. NASH cirrhosis is the second most common indication for LT in the United States, and patients present with higher rates of metabolic syndrome and cardiorenal complications.</p>
+    </div>
+
+    <div class="pub-highlight reveal" data-category="transplant biology">
+      <div class="pub-highlight__badge">
+        <span class="tag">Hepatology · 2020</span>
+      </div>
+      <h2 class="pub-highlight__title">Tacrolimus Impairs Kupffer Cell Capacity To Control Bacteremia: Why Transplant Recipients Are Susceptible To Infection</h2>
+      <p class="pub-highlight__authors">Carsten Deppermann, Moritz Peiseler, Joel Zindel, Lori Zbytnuik, Woo-Yong Lee, Elisa Pasini, Cristina Baciu, John Matelski, Yun Lee, Deepali Kumar, Atul Humar, Bas Surewaard, Paul Kubes*, <strong>Mamatha Bhat*</strong></p>
+      <p class="pub-highlight__citation">Hepatology. 2020. DOI: 10.1002/hep.31499</p>
+      <p class="pub-highlight__abstract">Retrospective analysis of 2,700+ liver transplant recipients showed that calcineurin inhibitors including tacrolimus significantly increased likelihood of Staphylococcus aureus infection. In murine models of MRSA bacteremia, tacrolimus reduced Kupffer cell capacity to capture, phagocytose, and destroy bacteria via TREM-1 pathway downregulation—mechanistically explaining the elevated infection rates observed clinically in immunosuppressed transplant recipients.</p>
+    </div>
+
+    <!-- ADDITIONAL PUBLICATIONS GRID -->
+    <div class="pub-grid">
+
+      <div class="pub-card reveal" data-category="ai-ml transplant">
+        <span class="tag">ATC 2024</span>
+        <h3 class="pub-card__title">Cumulative Exposure to Tacrolimus and Risk of Malignancy After Solid Organ Transplantation</h3>
+        <p class="pub-card__authors">Acuna SA, Zhao X, Naylor K, Smith G, Chan AW, Baxter N, Kim J, <strong>Bhat M</strong></p>
+        <p class="pub-card__venue">American Transplant Congress 2024</p>
+      </div>
+
+      <div class="pub-card reveal reveal-delay-1" data-category="ai-ml metabolic">
+        <span class="tag">ILTS 2024</span>
+        <h3 class="pub-card__title">Prediction and characterization of post-liver transplant MASH using deep machine learning</h3>
+        <p class="pub-card__authors">Ghosh S, Prayitno K, Naimimohasses S, Azhie A, Gonzalez Hodar L, Pasini E, Satapathy S, Rotman Y, <strong>Bhat M</strong></p>
+        <p class="pub-card__venue">ILTS Annual Congress 2024</p>
+      </div>
+
+      <div class="pub-card reveal reveal-delay-2" data-category="ai-ml transplant">
+        <span class="tag">ATC 2024</span>
+        <h3 class="pub-card__title">Machine Learning Models for Predicting Post-Transplant Lymphoproliferative Disease Risk</h3>
+        <p class="pub-card__authors">Azarfar G, Alotaibi M, Sun Y, Husain S, <strong>Bhat M</strong>, Hosseini-Moghaddam SM</p>
+        <p class="pub-card__venue">American Transplant Congress 2024</p>
+      </div>
+
+      <div class="pub-card reveal" data-category="ai-ml metabolic">
+        <span class="tag">Transplant AI Symposium 2025</span>
+        <h3 class="pub-card__title">CleVER-LG: A Multimodal Machine Learning Biomarker for Non-Invasive Diagnosis of Liver Graft Injury</h3>
+        <p class="pub-card__authors">Ghosh S, Baciu C, Naghibzadeh M, Azhie A, Brillian ME, et al., <strong>Bhat M</strong></p>
+        <p class="pub-card__venue">Ajmera Annual Research Day 2025 · 3rd Transplant AI Symposium 2025</p>
+      </div>
+
+      <div class="pub-card reveal reveal-delay-1" data-category="ai-ml transplant">
+        <span class="tag">medRxiv 2024</span>
+        <h3 class="pub-card__title">The AI Agent in the Room: Informing Objective Decision Making at the Transplant Selection Committee Through a Multi-Agent System</h3>
+        <p class="pub-card__authors">Azarfar G, et al., <strong>Bhat M</strong></p>
+        <p class="pub-card__venue">medRxiv 2024 · Oral: Sheila Sherlock Research Day 2025; T-CAIREM 2025</p>
+      </div>
+
+      <div class="pub-card reveal reveal-delay-2" data-category="metabolic biology">
+        <span class="tag">PSC · Methylation · 2025</span>
+        <h3 class="pub-card__title">Amongst Autoimmune Liver Diseases, PSC Demonstrates Distinct Methylation Profiles on Circulating DNA</h3>
+        <p class="pub-card__authors">Ghosh S, Baciu C, Pasini E, Cameron M, Nagler S, Alawi A, Gulamhusein A, Hirschfield G, <strong>Bhat M</strong></p>
+        <p class="pub-card__venue">EASL Congress 2025 · Canadian Liver Meeting 2025</p>
+      </div>
+
+      <div class="pub-card reveal" data-category="ai-ml transplant">
+        <span class="tag">Ajmera Research Day 2025</span>
+        <h3 class="pub-card__title">Modeling Long-Term Cardiovascular Risk for Post-Liver Transplant Patients</h3>
+        <p class="pub-card__authors">Pellow D, Naimimohasses S, Maksymowsky P, Moon ESK, Ray A, Phi QN, Manickavel P, Brudno M, <strong>Bhat M</strong></p>
+        <p class="pub-card__venue">Ajmera Annual Research Day 2025</p>
+      </div>
+
+      <div class="pub-card reveal reveal-delay-1" data-category="ai-ml metabolic">
+        <span class="tag">Hepatology Update 2025</span>
+        <h3 class="pub-card__title">A Multimodal ML Biomarker: Integrating cfDNA Methylation with Clinical Variables for Non-Invasive Diagnosis of MASH</h3>
+        <p class="pub-card__authors">Ghosh S, Baciu C, Ray A, Pasini E, Hupa K, <strong>Bhat M</strong></p>
+        <p class="pub-card__venue">Hepatology Update 2025 — Oral Presentation</p>
+      </div>
+
+      <div class="pub-card reveal reveal-delay-2" data-category="transplant biology">
+        <span class="tag">Ajmera Research Day 2024</span>
+        <h3 class="pub-card__title">Investigating Modulatory Pathways in Human Graft Fibrosis</h3>
+        <p class="pub-card__authors">Nguyen-Lefebvre AT, Caldwell L, Barutcu S, Chan K, Duan K, Selzner N, Wrana J, <strong>Bhat M</strong></p>
+        <p class="pub-card__venue">Ajmera Transplant Research Day, June 2024</p>
+      </div>
+
+      <div class="pub-card reveal" data-category="ai-ml transplant">
+        <span class="tag">Ajmera Research Day 2024</span>
+        <h3 class="pub-card__title">Harnessing Metabolites as Serum Biomarkers for Liver Graft Pathology Prediction Using Machine Learning</h3>
+        <p class="pub-card__authors">Baciu C, Ghosh S, Naimimohasses S, Rahmani A, Pasini E, Naghibzadeh M, Azhie A, <strong>Bhat M</strong></p>
+        <p class="pub-card__venue">Ajmera Transplant Research Day, June 2024</p>
+      </div>
+
+      <div class="pub-card reveal reveal-delay-1" data-category="ai-ml transplant">
+        <span class="tag">ATC 2024</span>
+        <h3 class="pub-card__title">Using Machine Learning to Predict COVID-19 Vaccine Responses in Immunocompromised Individuals</h3>
+        <p class="pub-card__authors">Azarfar G, Sun Y, Pasini E, Humar A, Kumar D, <strong>Bhat M</strong>, Ferreira VH</p>
+        <p class="pub-card__venue">American Transplant Congress 2024</p>
+      </div>
+
+      <div class="pub-card reveal reveal-delay-2" data-category="ai-ml transplant">
+        <span class="tag">Ajmera Research Day 2024</span>
+        <h3 class="pub-card__title">Prediction of Chronic Kidney Disease in Liver Transplant Patients Using Machine Learning</h3>
+        <p class="pub-card__authors">Chon J, Tan E, Sun Y, Azarfar G, Sidhu A, Jaeckel E, Merchant A, <strong>Bhat M</strong></p>
+        <p class="pub-card__venue">Ajmera Transplant Research Day, June 2024</p>
+      </div>
+
+    </div>
+
+    <!-- EXTERNAL LINKS CTA -->
+    <div class="pub-external reveal">
+      <p class="section-eyebrow">Full Publication Record</p>
+      <h3 class="pub-external__title">View complete publication list on external databases</h3>
+      <div class="pub-external__links">
+        <a href="https://pubmed.ncbi.nlm.nih.gov/?term=Mamatha+Bhat+liver+transplant" target="_blank" class="btn btn--ghost">PubMed</a>
+        <a href="https://scholar.google.com/scholar?q=Mamatha+Bhat+liver+transplant" target="_blank" class="btn btn--ghost">Google Scholar</a>
+        <a href="https://www.ncbi.nlm.nih.gov/myncbi/" target="_blank" class="btn btn--outline-amber">NCBI Bibliography</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer__inner">
+    <div class="footer__brand">
+      <div class="nav__logo">
+        <div class="nav__logo-mark">BL</div>
+        <div class="nav__logo-text">Bhat Liver Lab<span class="nav__logo-sub">UHN · U of T</span></div>
+      </div>
+      <p>Precision medicine to improve long-term outcomes after liver transplantation, powered by multimodal AI and systems biology.</p>
+    </div>
+    <div class="footer__col">
+      <h4>Navigate</h4>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="research.html">Research</a></li>
+        <li><a href="team.html">Our Team</a></li>
+        <li><a href="publications.html">Publications</a></li>
+        <li><a href="news.html">News &amp; Events</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer__col">
+      <h4>Research Areas</h4>
+      <ul>
+        <li><a href="research.html#ai-decision">AI Decision-Making</a></li>
+        <li><a href="research.html#hcc">HCC Evolution</a></li>
+        <li><a href="research.html#metabolic">Metabolic Disease</a></li>
+        <li><a href="research.html#complications">Complication Prediction</a></li>
+      </ul>
+    </div>
+    <div class="footer__col">
+      <h4>External Links</h4>
+      <ul>
+        <li><a href="https://www.uhn.ca/Transplant" target="_blank">Ajmera Transplant Centre</a></li>
+        <li><a href="https://tcairem.utoronto.ca/" target="_blank">T-CAIREM</a></li>
+        <li><a href="https://twitter.com/MamathaBhat3" target="_blank">Twitter / X</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <span>© 2025 Bhat Liver Lab, University Health Network.</span>
+    <span>Toronto, Canada &nbsp;·&nbsp; <a href="contact.html">Contact Us</a></span>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+<script src="../js/publications.js"></script>
+</body>
+</html>

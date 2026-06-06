@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Research — Bhat Liver Lab</title>
+  <meta name="description" content="Precision Medicine AI research program at the Bhat Lab: AI decision-making, HCC evolution, metabolic disease, and complication prediction in liver transplantation.">
+  <link rel="stylesheet" href="../css/main.css">
+  <link rel="stylesheet" href="../css/research.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav" id="nav">
+  <a href="../index.html" class="nav__logo">
+    <div class="nav__logo-mark">BL</div>
+    <div class="nav__logo-text">Bhat Liver Lab<span class="nav__logo-sub">UHN · University of Toronto</span></div>
+  </a>
+  <ul class="nav__links">
+    <li><a href="../index.html" class="nav__link">Home</a></li>
+    <li><a href="research.html" class="nav__link active">Research</a></li>
+    <li><a href="team.html" class="nav__link">Team</a></li>
+    <li><a href="publications.html" class="nav__link">Publications</a></li>
+    <li><a href="news.html" class="nav__link">News</a></li>
+    <li><a href="contact.html" class="nav__link">Contact</a></li>
+  </ul>
+  <a href="contact.html" class="nav__cta">Join the Lab</a>
+  <button class="nav__burger" aria-label="Menu"><span></span><span></span><span></span></button>
+</nav>
+<div class="nav__mobile">
+  <button class="nav__mobile-close" aria-label="Close">✕</button>
+  <a href="../index.html" class="nav__link">Home</a>
+  <a href="research.html" class="nav__link">Research</a>
+  <a href="team.html" class="nav__link">Team</a>
+  <a href="publications.html" class="nav__link">Publications</a>
+  <a href="news.html" class="nav__link">News</a>
+  <a href="contact.html" class="nav__link">Contact</a>
+</div>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="page-hero__bg">
+    <div class="page-hero__orb"></div>
+  </div>
+  <div class="container page-hero__inner">
+    <div class="reveal">
+      <p class="section-eyebrow">Research Program</p>
+      <h1 class="page-hero__title">Precision Medicine for <em>Liver Transplantation</em></h1>
+      <p class="page-hero__lead">A multimodal, AI-driven framework enabling personalised prediction and objective decision-making across the transplant continuum—from candidate selection to long-term survivorship.</p>
+    </div>
+    <nav class="research-nav reveal reveal-delay-2">
+      <a href="#ai-decision" class="research-nav__item">AI Decision-Making</a>
+      <a href="#hcc" class="research-nav__item">HCC Evolution</a>
+      <a href="#metabolic" class="research-nav__item">Metabolic Disease</a>
+      <a href="#complications" class="research-nav__item">Complication Prediction</a>
+      <a href="#translational" class="research-nav__item">Translational Impact</a>
+      <a href="#posters" class="research-nav__item">Posters &amp; Talks</a>
+    </nav>
+  </div>
+</section>
+
+<!-- RESEARCH OVERVIEW STRIP -->
+<section class="overview-strip">
+  <div class="container">
+    <div class="overview-strip__grid">
+      <div class="overview-strip__item reveal">
+        <div class="overview-strip__icon">
+          <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><path d="M11 2 L13.5 8 L20 8.5 L15 13 L16.5 20 L11 16.5 L5.5 20 L7 13 L2 8.5 L8.5 8Z" stroke="#e8a020" stroke-width="1.3" fill="none"/></svg>
+        </div>
+        <span>Multimodal AI</span>
+      </div>
+      <div class="overview-strip__item reveal reveal-delay-1">
+        <div class="overview-strip__icon">
+          <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><circle cx="11" cy="11" r="8" stroke="#1bbfa8" stroke-width="1.3"/><path d="M6 11 L9 14 L16 8" stroke="#1bbfa8" stroke-width="1.3" stroke-linecap="round"/></svg>
+        </div>
+        <span>Multi-Agent Systems</span>
+      </div>
+      <div class="overview-strip__item reveal reveal-delay-2">
+        <div class="overview-strip__icon">
+          <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><rect x="2" y="2" width="18" height="18" rx="3" stroke="#e8a020" stroke-width="1.3"/><path d="M6 14 L9 10 L12 12 L16 7" stroke="#e8a020" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <span>cfDNA Methylation</span>
+      </div>
+      <div class="overview-strip__item reveal reveal-delay-3">
+        <div class="overview-strip__icon">
+          <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><path d="M4 18 C4 11 11 4 11 4 C11 4 18 11 18 18" stroke="#1bbfa8" stroke-width="1.3"/><circle cx="11" cy="14" r="3" stroke="#1bbfa8" stroke-width="1.3"/></svg>
+        </div>
+        <span>Genomics &amp; Transcriptomics</span>
+      </div>
+      <div class="overview-strip__item reveal reveal-delay-4">
+        <div class="overview-strip__icon">
+          <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><rect x="3" y="6" width="16" height="12" rx="2" stroke="#e8a020" stroke-width="1.3"/><path d="M7 6 V4 M15 6 V4" stroke="#e8a020" stroke-width="1.3" stroke-linecap="round"/><line x1="3" y1="10" x2="19" y2="10" stroke="#e8a020" stroke-width="1.3"/></svg>
+        </div>
+        <span>Digital Twins &amp; Simulation</span>
+      </div>
+      <div class="overview-strip__item reveal reveal-delay-5">
+        <div class="overview-strip__icon">
+          <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><path d="M11 2 L20 7 L20 15 L11 20 L2 15 L2 7Z" stroke="#1bbfa8" stroke-width="1.3"/><line x1="11" y1="2" x2="11" y2="20" stroke="#1bbfa8" stroke-width="1.3" stroke-dasharray="2,2"/><line x1="2" y1="7" x2="20" y2="15" stroke="#1bbfa8" stroke-width="1.3" stroke-dasharray="2,2"/><line x1="2" y1="15" x2="20" y2="7" stroke="#1bbfa8" stroke-width="1.3" stroke-dasharray="2,2"/></svg>
+        </div>
+        <span>Systems Biology</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RESEARCH PILLARS -->
+<section class="research-pillars section-pad">
+  <div class="container">
+
+    <!-- PILLAR 1: AI Decision Making -->
+    <div class="rp" id="ai-decision">
+      <div class="rp__header reveal">
+        <div class="rp__num">01</div>
+        <div>
+          <span class="tag">Featured · medRxiv 2024</span>
+          <h2 class="rp__title">AI in Transplant <em>Decision-Making</em></h2>
+        </div>
+      </div>
+      <div class="rp__body">
+        <div class="rp__text reveal">
+          <p>Building on our study "The AI Agent in the Room: Informing Objective Decision Making at the Transplant Selection Committee," we are pioneering <strong>multi-agent AI systems</strong> that simulate the perspectives of different clinicians on the transplant selection committee.</p>
+          <p>These systems enhance objectivity, reduce bias, and provide consistent, ethically grounded support for evaluating transplant candidates across institutions and countries. Each agent is trained on distinct modalities and perspectives—generating transparent, consensus-driven recommendations.</p>
+          <div class="rp__highlights">
+            <div class="rp__highlight">
+              <span class="rp__highlight-label">Publication</span>
+              <span>medRxiv 2024 · "The AI Agent in the Room"</span>
+            </div>
+            <div class="rp__highlight">
+              <span class="rp__highlight-label">Presented at</span>
+              <span>3rd Annual Transplant AI Symposium · T-CAIREM 2025</span>
+            </div>
+            <div class="rp__highlight">
+              <span class="rp__highlight-label">Focus</span>
+              <span>Equitable waitlisting · Bias reduction · Responsible AI deployment</span>
+            </div>
+          </div>
+        </div>
+        <div class="rp__vis reveal reveal-delay-2">
+          <div class="agent-diagram">
+            <div class="agent-diagram__title">Multi-Agent Transplant Committee</div>
+            <div class="agent-diagram__agents">
+              <div class="agent-node agent-node--hepatologist">Hepatologist<br><span>Agent</span></div>
+              <div class="agent-node agent-node--surgeon">Surgeon<br><span>Agent</span></div>
+              <div class="agent-node agent-node--psychiatry">Psychiatry<br><span>Agent</span></div>
+              <div class="agent-node agent-node--coordinator">Coordinator<br><span>Agent</span></div>
+            </div>
+            <div class="agent-diagram__consensus">
+              <div class="agent-diagram__arrow">↓</div>
+              <div class="agent-consensus-box">
+                <div class="agent-consensus-box__label">Consensus Engine</div>
+                <div class="agent-consensus-box__output">Objective Recommendation</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="glow-line"></div>
+
+    <!-- PILLAR 2: HCC -->
+    <div class="rp" id="hcc">
+      <div class="rp__header reveal">
+        <div class="rp__num">02</div>
+        <div>
+          <span class="tag">Genomics · Nanomedicine</span>
+          <h2 class="rp__title">HCC Evolution in <em>Different Environments</em></h2>
+        </div>
+      </div>
+      <div class="rp__body rp__body--reverse">
+        <div class="rp__vis reveal">
+          <div class="rp__schema">
+            <div class="schema-box schema-box--amber">
+              <div class="schema-box__label">Immunosuppression</div>
+              <div class="schema-box__arrow">→</div>
+            </div>
+            <div class="schema-box schema-box--mid">
+              <div class="schema-box__label">Tumour Microenvironment</div>
+            </div>
+            <div class="schema-box schema-box--arrow-down">↓</div>
+            <div class="schema-row">
+              <div class="schema-box schema-box--teal">
+                <div class="schema-box__label">AI Integrative Analysis<br><span>Genomics + Transcriptomics</span></div>
+              </div>
+              <div class="schema-box schema-box--teal">
+                <div class="schema-box__label">Nanoparticle Therapy<br><span>Porphysomes</span></div>
+              </div>
+            </div>
+            <div class="schema-box schema-box--arrow-down">↓</div>
+            <div class="schema-box schema-box--result">
+              <div class="schema-box__label">Targeted Intervention Map</div>
+            </div>
+          </div>
+        </div>
+        <div class="rp__text reveal reveal-delay-2">
+          <p>We investigate the <strong>molecular basis of recurrent HCC</strong> in post-transplant patients, particularly under immunosuppression. The transplant setting creates a unique immunological environment that shapes tumour evolution in ways not seen in non-transplant patients.</p>
+          <p>Using AI-driven integrative analysis of genomic and transcriptomic data, along with experimental models, we aim to map tumour evolution and uncover pathways that can guide image-guided therapy—including nanoparticle-based approaches such as porphysomes.</p>
+          <div class="rp__highlights">
+            <div class="rp__highlight">
+              <span class="rp__highlight-label">Techniques</span>
+              <span>Whole-exome sequencing · scRNA-seq · Spatial transcriptomics</span>
+            </div>
+            <div class="rp__highlight">
+              <span class="rp__highlight-label">Therapeutic Target</span>
+              <span>Nanoparticle porphysome drug delivery systems</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="glow-line"></div>
+
+    <!-- PILLAR 3: Metabolic -->
+    <div class="rp" id="metabolic">
+      <div class="rp__header reveal">
+        <div class="rp__num">03</div>
+        <div>
+          <span class="tag">MASH · NAFLD · Diabetes</span>
+          <h2 class="rp__title">Metabolic Disease <em>Post-Transplant</em></h2>
+        </div>
+      </div>
+      <div class="rp__body">
+        <div class="rp__text reveal">
+          <p>Our research into non-alcoholic fatty liver disease (NAFLD) / MASH and post-transplant diabetes integrates <strong>omics datasets, cell-free methylation profiles</strong>, and predictive AI models. We are developing AI-powered screening protocols that combine clinical data, elastography, and systems biology approaches.</p>
+          <p>Experimental microbiome transfer models further allow us to explore causality and identify novel therapeutic targets. Our CleVER-LG biomarker—a multimodal machine learning approach integrating cfDNA methylation with clinical variables—represents a significant step toward non-invasive liver graft injury diagnosis.</p>
+          <div class="rp__highlights">
+            <div class="rp__highlight">
+              <span class="rp__highlight-label">Biomarker</span>
+              <span>CleVER-LG — multimodal ML for non-invasive graft injury diagnosis</span>
+            </div>
+            <div class="rp__highlight">
+              <span class="rp__highlight-label">Clinical Trial</span>
+              <span>Semaglutide for Metabolic Disease in Liver Transplant Recipients (Phase IV RCT)</span>
+            </div>
+            <div class="rp__highlight">
+              <span class="rp__highlight-label">Data Layers</span>
+              <span>Metabolomics · cfDNA methylation · Microbiome · Elastography</span>
+            </div>
+          </div>
+        </div>
+        <div class="rp__vis reveal reveal-delay-2">
+          <div class="data-layers">
+            <div class="data-layer-label">Multimodal Data Integration</div>
+            <div class="data-layer" style="--i:0">
+              <div class="data-layer__bar"></div>
+              <span>Clinical Variables</span>
+            </div>
+            <div class="data-layer" style="--i:1">
+              <div class="data-layer__bar"></div>
+              <span>cfDNA Methylation</span>
+            </div>
+            <div class="data-layer" style="--i:2">
+              <div class="data-layer__bar"></div>
+              <span>Metabolomics</span>
+            </div>
+            <div class="data-layer" style="--i:3">
+              <div class="data-layer__bar"></div>
+              <span>Microbiome</span>
+            </div>
+            <div class="data-layer" style="--i:4">
+              <div class="data-layer__bar"></div>
+              <span>Elastography</span>
+            </div>
+            <div class="data-layer data-layer--output">
+              <div class="data-layer__bar data-layer__bar--output"></div>
+              <span>MASH Risk Score</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="glow-line"></div>
+
+    <!-- PILLAR 4: Complications -->
+    <div class="rp" id="complications">
+      <div class="rp__header reveal">
+        <div class="rp__num">04</div>
+        <div>
+          <span class="tag">Neural Networks · Risk Prediction</span>
+          <h2 class="rp__title">AI-Powered Prediction of <em>Post-Transplant Complications</em></h2>
+        </div>
+      </div>
+      <div class="rp__body rp__body--reverse">
+        <div class="rp__vis reveal">
+          <div class="complication-grid">
+            <div class="comp-card">
+              <span class="comp-card__icon">🫀</span>
+              <span class="comp-card__name">Cardiovascular Events</span>
+              <div class="comp-card__bar"><div class="comp-card__fill" style="--pct:88%"></div></div>
+            </div>
+            <div class="comp-card">
+              <span class="comp-card__icon">🧬</span>
+              <span class="comp-card__name">Graft Fibrosis</span>
+              <div class="comp-card__bar"><div class="comp-card__fill" style="--pct:82%"></div></div>
+            </div>
+            <div class="comp-card">
+              <span class="comp-card__icon">🫘</span>
+              <span class="comp-card__name">Kidney Dysfunction (CKD)</span>
+              <div class="comp-card__bar"><div class="comp-card__fill" style="--pct:79%"></div></div>
+            </div>
+            <div class="comp-card">
+              <span class="comp-card__icon">🔬</span>
+              <span class="comp-card__name">PTLD Risk</span>
+              <div class="comp-card__bar"><div class="comp-card__fill" style="--pct:75%"></div></div>
+            </div>
+            <div class="comp-card">
+              <span class="comp-card__icon">🦠</span>
+              <span class="comp-card__name">Infection (COVID Vaccine)</span>
+              <div class="comp-card__bar"><div class="comp-card__fill comp-card__fill--teal" style="--pct:72%"></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="rp__text reveal reveal-delay-2">
+          <p>With international partners, we are developing and evaluating <strong>risk calculators and neural-network–based models</strong> to predict complications such as graft fibrosis, kidney dysfunction, PTLD, and cardiovascular events.</p>
+          <p>These predictive tools are powered by ranked clinical and molecular features, guiding personalised preventive care, optimisation of immunosuppression, and timely interventions. Our cardiovascular risk model for post-liver transplant patients is being integrated into the EPIC clinical system.</p>
+          <div class="rp__highlights">
+            <div class="rp__highlight">
+              <span class="rp__highlight-label">Model types</span>
+              <span>Transformer · Random Forest · Gradient Boosting · Neural Networks</span>
+            </div>
+            <div class="rp__highlight">
+              <span class="rp__highlight-label">Integration</span>
+              <span>EPIC EHR integration for real-time cardiovascular risk scoring</span>
+            </div>
+            <div class="rp__highlight">
+              <span class="rp__highlight-label">International</span>
+              <span>Multi-centre validation across UHN, SRTR, and international cohorts</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="glow-line"></div>
+
+    <!-- PILLAR 5: Translational -->
+    <div class="rp" id="translational">
+      <div class="rp__header reveal">
+        <div class="rp__num">05</div>
+        <div>
+          <span class="tag">Bench-to-Bedside · Digital Twins</span>
+          <h2 class="rp__title"><em>Translational</em> Impact</h2>
+        </div>
+      </div>
+      <div class="rp__body">
+        <div class="rp__text reveal">
+          <p>By uniting AI with systems biology, patient cohorts, digital twins, and experimental validation, our work is charting a path toward <strong>AI-informed precision transplantation</strong>. This multidisciplinary approach ensures that liver transplant recipients not only survive, but thrive long-term.</p>
+          <p>Our bench-to-bedside translational pipeline rigorously validates insights across international cohorts and interrogates them using digital twins, in silico simulations, and experimental platforms. This iterative framework enables both biological discovery and clinical deployment—ensuring models are not only accurate, but actionable.</p>
+          <div class="rp__pipeline">
+            <div class="rp__pipeline-step">
+              <div class="rp__pipeline-num">①</div>
+              <div class="rp__pipeline-label">Multimodal Data Collection</div>
+            </div>
+            <div class="rp__pipeline-arrow">→</div>
+            <div class="rp__pipeline-step">
+              <div class="rp__pipeline-num">②</div>
+              <div class="rp__pipeline-label">AI Model Development</div>
+            </div>
+            <div class="rp__pipeline-arrow">→</div>
+            <div class="rp__pipeline-step">
+              <div class="rp__pipeline-num">③</div>
+              <div class="rp__pipeline-label">International Validation</div>
+            </div>
+            <div class="rp__pipeline-arrow">→</div>
+            <div class="rp__pipeline-step">
+              <div class="rp__pipeline-num">④</div>
+              <div class="rp__pipeline-label">Digital Twin Simulation</div>
+            </div>
+            <div class="rp__pipeline-arrow">→</div>
+            <div class="rp__pipeline-step rp__pipeline-step--final">
+              <div class="rp__pipeline-num">⑤</div>
+              <div class="rp__pipeline-label">Clinical Deployment</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- POSTERS & PRESENTATIONS -->
+<section class="posters section-pad" id="posters">
+  <div class="container">
+    <div class="posters__header reveal">
+      <p class="section-eyebrow">Scholarly Dissemination</p>
+      <h2 class="section-title">Posters &amp; <em>Presentations</em></h2>
+    </div>
+
+    <div class="tabs" data-tabs>
+      <div class="tabs__nav reveal reveal-delay-1">
+        <button class="tabs__btn active" data-tab="2025">2025</button>
+        <button class="tabs__btn" data-tab="2024">2024</button>
+        <button class="tabs__btn" data-tab="oral">Oral Presentations</button>
+      </div>
+
+      <!-- 2025 POSTERS -->
+      <div class="tab-panel active" data-panel="2025">
+        <div class="poster-list">
+          <div class="poster-item reveal">
+            <div class="poster-item__meta">
+              <span class="tag">EASL Congress 2025 · Amsterdam</span>
+            </div>
+            <p class="poster-item__authors">Ghosh S, Baciu C, Pasini E, Cameron M, Nagler S, Alawi A, Gulamhusein A, Hirschfield G, <strong>Bhat M.</strong></p>
+            <h4 class="poster-item__title">Amongst Autoimmune Liver Diseases, Primary Sclerosing Cholangitis Demonstrates Distinct Methylation Profiles on Circulating DNA.</h4>
+          </div>
+          <div class="poster-item reveal reveal-delay-1">
+            <div class="poster-item__meta">
+              <span class="tag">Ajmera Research Day 2025 · Toronto</span>
+            </div>
+            <p class="poster-item__authors">Ghosh S, Baciu C, Naghibzadeh M, Azhie A, Brillian ME, Shi C, Naimimohasses S, Fischer S, Holdsworth S, Rahmani A, Pasini E, Hasjim BJ, Brudno M, Jaeckel E, De Carvalho DD, Engel B, Taubert R, <strong>Bhat M.</strong></p>
+            <h4 class="poster-item__title">CleVER-LG: A Multimodal Machine Learning Biomarker for Non-Invasive Diagnosis of Liver Graft Injury.</h4>
+          </div>
+          <div class="poster-item reveal reveal-delay-2">
+            <div class="poster-item__meta">
+              <span class="tag">Ajmera Research Day 2025 · Toronto</span>
+            </div>
+            <p class="poster-item__authors">Naimimohasses S, Ray A, Tan E, Wiggins A, Hasjim BJ, Chen S, <strong>Bhat M.</strong></p>
+            <h4 class="poster-item__title">Impact of Cystic Fibrosis Transmembrane Conductance Regulator Modulating Therapies on Liver Transplant Outcomes.</h4>
+          </div>
+          <div class="poster-item reveal reveal-delay-3">
+            <div class="poster-item__meta">
+              <span class="tag">Ajmera Research Day 2025 · Toronto</span>
+            </div>
+            <p class="poster-item__authors">Pellow D, Naimimohasses S, Maksymowsky P, Moon ESK, Ray A, Phi QN, Manickavel P, Brudno M, <strong>Bhat M.</strong></p>
+            <h4 class="poster-item__title">Modeling Long Term Cardiovascular Risk for Post-Liver Transplant Patients.</h4>
+          </div>
+          <div class="poster-item reveal">
+            <div class="poster-item__meta">
+              <span class="tag">3rd Transplant AI Symposium · Nov 2025</span>
+            </div>
+            <p class="poster-item__authors">Ghosh S, Baciu C, Ray A, Pasini E, Hupa K, <strong>Bhat M.</strong></p>
+            <h4 class="poster-item__title">Integration of Cell-free DNA Methylation Markers through a Machine Learning Model Provides Distinctive Features for Non-Invasive Diagnosis of MASH.</h4>
+          </div>
+          <div class="poster-item reveal reveal-delay-1">
+            <div class="poster-item__meta">
+              <span class="tag">3rd Transplant AI Symposium · Nov 2025</span>
+            </div>
+            <p class="poster-item__authors">Azarfar G, et al.</p>
+            <h4 class="poster-item__title">Machine Learning Models for Predicting Post-Transplant Lymphoproliferative Disease Risk: Insights from a Large-Scale Retrospective Cohort Study.</h4>
+          </div>
+          <div class="poster-item reveal reveal-delay-2">
+            <div class="poster-item__meta">
+              <span class="tag">UHN STAR Research Day · 2025</span>
+            </div>
+            <p class="poster-item__authors">Ruthiran R, et al.</p>
+            <h4 class="poster-item__title">Unraveling Epigenetic Aging and Fibrosis Progression in Diabetes-Associated MASH Using Multimodal AI.</h4>
+          </div>
+          <div class="poster-item reveal reveal-delay-3">
+            <div class="poster-item__meta">
+              <span class="tag">Canadian Liver Meeting · Quebec City 2025</span>
+            </div>
+            <p class="poster-item__authors">Ghosh S, Baciu C, Pasini E, Cameron M, Nagler S, Alawi A, Gulamhusein A, Hirschfield G, <strong>Bhat M.</strong></p>
+            <h4 class="poster-item__title">Amongst Autoimmune Liver Diseases, Primary Sclerosing Cholangitis Demonstrates Distinct Methylation Profiles on Circulating DNA.</h4>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2024 POSTERS -->
+      <div class="tab-panel" data-panel="2024">
+        <div class="poster-list">
+          <div class="poster-item reveal">
+            <div class="poster-item__meta">
+              <span class="tag">ATC 2024</span>
+            </div>
+            <p class="poster-item__authors">Azarfar G, Sun Y, Pasini E, Humar A, Kumar D, <strong>Bhat M</strong>, Ferreira VH.</p>
+            <h4 class="poster-item__title">Using Machine Learning to Predict COVID-19 Vaccine Responses in Immunocompromised Individuals.</h4>
+          </div>
+          <div class="poster-item reveal reveal-delay-1">
+            <div class="poster-item__meta">
+              <span class="tag">ATC 2024</span>
+            </div>
+            <p class="poster-item__authors">Azarfar G, Alotaibi M, Sun Y, Husain S, <strong>Bhat M</strong>, Hosseini-Moghaddam SM.</p>
+            <h4 class="poster-item__title">Machine Learning Models for Predicting Post-Transplant Lymphoproliferative Disease Risk: Insights from a Large-Scale Retrospective Cohort Study.</h4>
+          </div>
+          <div class="poster-item reveal reveal-delay-2">
+            <div class="poster-item__meta">
+              <span class="tag">Ajmera Research Day · June 2024</span>
+            </div>
+            <p class="poster-item__authors">Nguyen-Lefebvre AT, Caldwell L, Barutcu S, Chan K, Duan K, Selzner N, Wrana J, <strong>Bhat M.</strong></p>
+            <h4 class="poster-item__title">Investigating Modulatory Pathways in Human Graft Fibrosis.</h4>
+          </div>
+          <div class="poster-item reveal reveal-delay-3">
+            <div class="poster-item__meta">
+              <span class="tag">Ajmera Research Day · June 2024</span>
+            </div>
+            <p class="poster-item__authors">Baciu C, Ghosh S, Naimimohasses S, Rahmani A, Pasini E, Naghibzadeh M, Azhie A, <strong>Bhat M.</strong></p>
+            <h4 class="poster-item__title">Harnessing Metabolites as Serum Biomarkers for Liver Graft Pathology Prediction Using Machine Learning.</h4>
+          </div>
+          <div class="poster-item reveal">
+            <div class="poster-item__meta">
+              <span class="tag">ILTS 2024</span>
+            </div>
+            <p class="poster-item__authors">Ghosh S, Prayitno K, Naimimohasses S, Azhie A, Gonzalez Hodar L, Pasini E, Satapathy S, Rotman Y, <strong>Bhat M.</strong></p>
+            <h4 class="poster-item__title">Prediction and Characterization of Post-Liver Transplant Metabolic Dysfunction-Associated Steatohepatitis (MASH) Using Deep Machine Learning.</h4>
+          </div>
+          <div class="poster-item reveal reveal-delay-1">
+            <div class="poster-item__meta">
+              <span class="tag">Ajmera Research Day · June 2024</span>
+            </div>
+            <p class="poster-item__authors">Chon J, Tan E, Sun Y, Azarfar G, Sidhu A, Jaeckel E, Merchant A, <strong>Bhat M.</strong></p>
+            <h4 class="poster-item__title">Prediction of Chronic Kidney Disease in Liver Transplant Patients Using Machine Learning.</h4>
+          </div>
+        </div>
+      </div>
+
+      <!-- ORAL PRESENTATIONS -->
+      <div class="tab-panel" data-panel="oral">
+        <div class="poster-list">
+          <div class="poster-item reveal">
+            <div class="poster-item__meta">
+              <span class="tag">Oral Presentation · Sheila Sherlock Research Day · Oct 2025</span>
+            </div>
+            <p class="poster-item__authors">Azarfar G, et al.</p>
+            <h4 class="poster-item__title">The AI Agent in the Room: Informing Objective Decision Making at the Transplant Selection Committee Through a Multi-Agent System.</h4>
+          </div>
+          <div class="poster-item reveal reveal-delay-1">
+            <div class="poster-item__meta">
+              <span class="tag">Oral Presentation · T-CAIREM · Nov 2025</span>
+            </div>
+            <p class="poster-item__authors">Azarfar G, et al.</p>
+            <h4 class="poster-item__title">Evaluation of a Safe and Collaborative AI Agent for Clinical Decision Support in Liver Transplant Candidate Assessment.</h4>
+          </div>
+          <div class="poster-item reveal reveal-delay-2">
+            <div class="poster-item__meta">
+              <span class="tag">Oral Presentation · Hepatology Update 2025 · Oct 2025</span>
+            </div>
+            <p class="poster-item__authors">Ghosh S, Baciu C, Ray A, Pasini E, Hupa K, <strong>Bhat M.</strong></p>
+            <h4 class="poster-item__title">A Multimodal Machine Learning Biomarker: Integrating Cell-free DNA Methylation with Clinical Variables for Non-Invasive Diagnosis of MASH.</h4>
+          </div>
+          <div class="poster-item reveal reveal-delay-3">
+            <div class="poster-item__meta">
+              <span class="tag">Oral Presentation · ATC 2024 · June 2024</span>
+            </div>
+            <p class="poster-item__authors">Acuna SA, Zhao X, Naylor K, Smith G, Chan AW, Baxter N, Kim J, <strong>Bhat M.</strong></p>
+            <h4 class="poster-item__title">Cumulative Exposure to Tacrolimus and Risk of Malignancy After Solid Organ Transplantation.</h4>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer__inner">
+    <div class="footer__brand">
+      <div class="nav__logo">
+        <div class="nav__logo-mark">BL</div>
+        <div class="nav__logo-text">Bhat Liver Lab<span class="nav__logo-sub">UHN · U of T</span></div>
+      </div>
+      <p>Precision medicine to improve long-term outcomes after liver transplantation, powered by multimodal AI and systems biology.</p>
+    </div>
+    <div class="footer__col">
+      <h4>Navigate</h4>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="research.html">Research</a></li>
+        <li><a href="team.html">Our Team</a></li>
+        <li><a href="publications.html">Publications</a></li>
+        <li><a href="news.html">News &amp; Events</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer__col">
+      <h4>Research Pillars</h4>
+      <ul>
+        <li><a href="#ai-decision">AI Decision-Making</a></li>
+        <li><a href="#hcc">HCC Evolution</a></li>
+        <li><a href="#metabolic">Metabolic Disease</a></li>
+        <li><a href="#complications">Complication Prediction</a></li>
+        <li><a href="#translational">Translational Impact</a></li>
+      </ul>
+    </div>
+    <div class="footer__col">
+      <h4>Links</h4>
+      <ul>
+        <li><a href="https://www.uhn.ca/" target="_blank">University Health Network</a></li>
+        <li><a href="https://www.uhn.ca/Transplant" target="_blank">Ajmera Transplant Centre</a></li>
+        <li><a href="https://tcairem.utoronto.ca/" target="_blank">T-CAIREM</a></li>
+        <li><a href="https://twitter.com/MamathaBhat3" target="_blank">Twitter / X</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <span>© 2025 Bhat Liver Lab, University Health Network.</span>
+    <span>Toronto, Canada &nbsp;·&nbsp; <a href="contact.html">Contact Us</a></span>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+</body>
+</html>
